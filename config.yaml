@@ -1,0 +1,40 @@
+# CloudOS Development Configuration
+# This file contains development-specific settings
+
+# Development mode settings
+dev_mode: true
+dev_skip_auth: true
+debug_mode: true
+
+# Logging configuration
+log_level: DEBUG
+log_file_path: ./logs/cloudos.log
+max_log_size: 50  # MB
+log_backup_count: 3
+
+# Sync settings for development
+sync_interval: 10  # seconds (faster for development)
+max_concurrent_syncs: 3
+conflict_resolution: auto
+
+# Security settings (relaxed for development)
+session_timeout: 60  # minutes
+max_login_attempts: 10
+enable_2fa: false
+
+# System settings
+cloudos_version: "1.0.0-dev"
+system_locale: "en_US.UTF-8"
+system_timezone: "UTC"
+
+# Cloud storage (development)
+default_cloud_provider: "google_drive"
+enable_multi_cloud_backup: false
+cloud_sync_timeout: 60
+
+# Web filtering (disabled for development)
+enable_web_filter: false
+default_filter_policy: "allow"
+
+# Network settings
+enable_vpn: false

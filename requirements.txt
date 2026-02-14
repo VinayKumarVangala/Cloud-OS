@@ -1,0 +1,83 @@
+# CloudOS Python Dependencies
+
+# ===== CORE FRAMEWORK =====
+python-dotenv==1.0.0          # Environment variable management
+pydantic==2.4.2               # Data validation and settings management
+click==8.1.7                  # Command line interface framework
+rich==13.6.0                  # Rich text and beautiful formatting
+
+# ===== AUTHENTICATION =====
+google-auth==2.23.4           # Google authentication library
+google-auth-oauthlib==1.1.0   # Google OAuth 2.0 flow
+google-auth-httplib2==0.1.1   # Google Auth HTTP transport
+msal==1.24.1                  # Microsoft Authentication Library
+dropbox==11.36.2              # Dropbox API client
+pyotp==2.9.0                  # TOTP (Time-based One-Time Password)
+qrcode==7.4.2                 # QR code generation for 2FA
+
+# ===== CLOUD STORAGE =====
+google-api-python-client==2.103.0  # Google Drive API
+google-cloud-storage==2.10.0       # Google Cloud Storage
+requests==2.31.0                   # HTTP library
+requests-oauthlib==1.3.1           # OAuth for requests
+
+# ===== FILE SYSTEM & SYNC =====
+watchdog==3.0.0               # File system event monitoring
+rclone-python==0.1.16         # Python wrapper for rclone
+fusepy==3.0.1                 # FUSE filesystem in Python
+pathlib2==2.3.7               # Enhanced pathlib functionality
+
+# ===== DATABASE =====
+sqlalchemy==2.0.23            # SQL toolkit and ORM
+sqlite3                       # SQLite database (built-in)
+alembic==1.12.1               # Database migration tool
+
+# ===== ENCRYPTION & SECURITY =====
+cryptography==41.0.7          # Cryptographic recipes and primitives
+bcrypt==4.0.1                 # Password hashing
+pynacl==1.5.0                 # Networking and Cryptography library
+keyring==24.2.0               # System keyring access
+
+# ===== NETWORKING =====
+psutil==5.9.6                 # System and process utilities
+netifaces==0.11.0             # Network interface information
+dnspython==2.4.2              # DNS toolkit
+scapy==2.5.0                  # Network packet manipulation
+
+# ===== WEB FILTERING =====
+tldextract==5.0.1             # Domain extraction from URLs
+validators==0.22.0            # Data validation library
+urllib3==2.0.7                # HTTP client library
+
+# ===== GUI & DESKTOP =====
+PyQt6==6.6.0                  # Cross-platform GUI toolkit
+PyQt6-WebEngine==6.6.0        # Web engine for PyQt6
+pillow==10.1.0                # Python Imaging Library
+
+# ===== LOGGING & MONITORING =====
+loguru==0.7.2                 # Modern logging library
+prometheus-client==0.19.0     # Prometheus monitoring client
+psutil==5.9.6                 # System monitoring
+
+# ===== CONFIGURATION =====
+pyyaml==6.0.1                 # YAML parser and emitter
+toml==0.10.2                  # TOML parser
+configparser==6.0.0           # Configuration file parser
+
+# ===== TESTING =====
+pytest==7.4.3                 # Testing framework
+pytest-asyncio==0.21.1        # Async testing support
+pytest-cov==4.1.0             # Coverage plugin for pytest
+mock==5.1.0                   # Mock object library
+
+# ===== DEVELOPMENT TOOLS =====
+black==23.10.1                # Code formatter
+flake8==6.1.0                 # Code linting
+mypy==1.7.0                   # Static type checker
+pre-commit==3.5.0             # Pre-commit hooks
+
+# ===== UTILITIES =====
+schedule==1.2.0               # Job scheduling library
+humanize==4.8.0               # Human-friendly data formatting
+tqdm==4.66.1                  # Progress bars
+colorama==0.4.6               # Cross-platform colored terminal text
